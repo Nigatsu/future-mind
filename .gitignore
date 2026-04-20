@@ -1,0 +1,23 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.tsbuildinfo
+
+# data
+data/*
+!data/.gitkeep
+storage/images/*
+!storage/images/.gitkeep
+
+# os
+.DS_Store
+
+# editors
+.idea/
+.vscode/
+
+# logs
+*.log
+npm-debug.log*

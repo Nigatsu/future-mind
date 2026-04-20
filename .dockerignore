@@ -1,0 +1,16 @@
+node_modules
+dist
+*.tsbuildinfo
+coverage
+.git
+.gitignore
+.env
+.env.local
+data
+storage
+README.md
+test
+*.log
+.DS_Store
+.idea
+.vscode
